@@ -401,7 +401,10 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   if ((E.musica || []).length) {
     const grupos = E.musica.map(m => m.enlace ? `<a href="${esc(m.enlace)}" target="_blank" rel="noopener">${esc(m.nombre)}</a>` : esc(m.nombre));
     const lista = grupos.length > 1 ? grupos.slice(0, -1).join(", ") + " y " + grupos.at(-1) : grupos[0];
-    $("#musica").innerHTML = `${E.hora_musica ? esc(E.hora_musica) + " · " : ""}Música en vivo con ${lista}`;
+    const horas = new Set(E.musica.map(m => m.hora || ""));
+    $("#musica").innerHTML = horas.size > 1  // cada grupo a su hora
+      ? "Música en vivo: " + E.musica.map((m, i) => `${esc(m.hora || "")} ${grupos[i]}`).join(" · ")
+      : `${E.hora_musica ? esc(E.hora_musica) + " · " : ""}Música en vivo con ${lista}`;
     $("#musica").hidden = false;
   }
   $("#pasos").innerHTML = (E.como_pujar || []).map((t, i) =>
@@ -446,7 +449,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
     ["Escultura", /escultura|yeso|arcilla|masilla|resina|bronce|porcelana/i],
     ["Grabado", /grabado|xilograf|linograb|aguafuerte|litograf/i],
     ["Acuarela", /acuarela/i],
-    ["Pintura", /óleo|oleo|acr[ií]lico|pintura|gouache|vinilo/i],
+    ["Pintura", /óleo|oleo|acr[ií]lico|pintura|gouache|vinilo|relieve|textura/i],
     ["Dibujo", /dibujo|carboncillo|grafito|l[aá]piz|tinta|pastel/i],
   ];
   const categoria = o => real(o.tecnica) ? (CATEGORIAS.find(([, re]) => re.test(o.tecnica)) || [""])[0] : "";
@@ -454,7 +457,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   function pintar(filtro) {
     galeria.innerHTML = obras.map((o, i) => (filtro && categoria(o) !== filtro) ? "" : `
       <button class="obra" data-i="${i}" aria-label="Ver ${esc(o.titulo)}">
-        <div class="marco"><img src="${o.fotos[0].p}" width="${o.fotos[0].w}" height="${o.fotos[0].h}" alt="${esc(o.titulo)}, de ${esc(o.artista)}" loading="lazy"></div>
+        <div class="marco"><img src="${o.fotos[0].p}" width="${o.fotos[0].w}" height="${o.fotos[0].h}" alt="${esc(o.titulo)}${o.artista ? ", de " + esc(o.artista) : ""}" loading="lazy"></div>
         <div class="pie"><b>${esc(o.titulo)}</b><span>${o.precio == null ? "" : pesos(o.precio)}</span></div>
       </button>`).join("");
   }
@@ -485,7 +488,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
       img.src = f.p;  // miniatura ya cargada: se ve al instante
       grande.addEventListener("load", () => { if (img.dataset.quiere === f.g) img.src = f.g; }, {once: true});
     }
-    $("#visor-img").alt = `${o.titulo}, de ${o.artista}`;
+    $("#visor-img").alt = o.artista ? `${o.titulo}, de ${o.artista}` : o.titulo;
     $("#v-minis").querySelectorAll("button").forEach((b, k) => b.setAttribute("aria-current", k === j));
   }
   function abrir(i) {
@@ -525,7 +528,7 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
   });
   $("#compartir").onclick = async () => {
     const o = obras[actual], url = location.origin + location.pathname + "#" + o.id;
-    const texto = `${o.titulo}, de ${o.artista} — ${nombre} en Poleka`;
+    const texto = `${o.titulo}${o.artista ? ", de " + o.artista : ""} — ${nombre} en Poleka`;
     try {
       if (navigator.share) await navigator.share({title: texto, url});
       else { await navigator.clipboard.writeText(url); $("#compartir").textContent = "¡Enlace copiado!"; setTimeout(() => $("#compartir").textContent = "Compartir esta obra", 2000); }

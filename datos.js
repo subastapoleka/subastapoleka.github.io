@@ -4,26 +4,28 @@ window.SUBASTA = {
   "lugar": "Poleka Café Cultural",
   "direccion": "Calle 62 #24-24, Barrio La Estrella, Manizales",
   "fecha_cierre": "2026-12-04",
-  "hora_cierre": "5:00 p.m.",
   "horario_visita": "Lunes a sábado desde las 8:00 a.m. · Domingos y festivos desde las 11:00 a.m.",
   "cierre_texto": "Noche de cierre con música en vivo, emprendimientos y más sorpresas por anunciar.",
   "contacto_nombre": "Daniel Peña",
   "contacto_whatsapp": "+57 321 9880468",
   "instagram": "https://www.instagram.com/poleka_cafe_cultural/",
-  "hora_musica": "6:30 p.m.",
   "como_pujar": [
    "Visita Poleka y mira las obras en persona.",
    "Escribe tu nombre y tu oferta en la hoja que está junto a la obra. Debe superar la última oferta.",
    "¿No puedes ir? Encarga a alguien de confianza que firme la hoja por ti.",
    "La oferta más alta al cierre del 4 de diciembre se lleva la obra."
   ],
+  "hora_cierre": "5:00 p.m.",
+  "hora_musica": "6:30 p.m.",
   "musica": [
    {
     "nombre": "Andreina.music",
+    "hora": "6:30 p.m.",
     "enlace": "https://www.instagram.com/andreina.music/"
    },
    {
     "nombre": "Mala Hierba",
+    "hora": "8:30 p.m.",
     "enlace": ""
    }
   ]
@@ -33,205 +35,205 @@ window.SUBASTA = {
    "id": "angel",
    "titulo": "Angel",
    "artista": "Daniel Peña",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
+   "tecnica": "Pintura al óleo sobre lienzo",
+   "soporte": "",
+   "medidas": "40 x 60cm",
+   "precio": 120000,
    "descripcion": "",
-   "anio": "",
+   "anio": "2021",
    "fotos": [
     {
      "g": "img/angel-1-g.webp",
      "p": "img/angel-1-p.webp",
-     "w": 2977,
+     "w": 2961,
      "h": 4454
     },
     {
      "g": "img/angel-1-d1-g.webp",
      "p": "img/angel-1-d1-p.webp",
-     "w": 890,
-     "h": 890,
+     "w": 873,
+     "h": 873,
      "detalle": true
     },
     {
      "g": "img/angel-1-d2-g.webp",
      "p": "img/angel-1-d2-p.webp",
-     "w": 889,
-     "h": 890,
+     "w": 873,
+     "h": 873,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "obra-06",
-   "titulo": "Obra 06",
-   "artista": "Sebastian Valencia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
+   "id": "no-quiero-pensar",
+   "titulo": "“No quiero pensar”",
+   "artista": "Sebastián Valencia López",
+   "tecnica": "Grabado punta seca",
+   "soporte": "Durex",
+   "medidas": "",
+   "precio": 25000,
+   "descripcion": "Grabado en punta seca, estampa 3/10",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/obra-06-1-g.webp",
-     "p": "img/obra-06-1-p.webp",
+     "g": "img/no-quiero-pensar-1-g.webp",
+     "p": "img/no-quiero-pensar-1-p.webp",
      "w": 2134,
      "h": 3201
     },
     {
-     "g": "img/obra-06-1-d1-g.webp",
-     "p": "img/obra-06-1-d1-p.webp",
+     "g": "img/no-quiero-pensar-1-d1-g.webp",
+     "p": "img/no-quiero-pensar-1-d1-p.webp",
      "w": 629,
      "h": 630,
      "detalle": true
     },
     {
-     "g": "img/obra-06-1-d2-g.webp",
-     "p": "img/obra-06-1-d2-p.webp",
+     "g": "img/no-quiero-pensar-1-d2-g.webp",
+     "p": "img/no-quiero-pensar-1-d2-p.webp",
      "w": 629,
      "h": 629,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "obra-07",
-   "titulo": "Obra 07",
-   "artista": "Sebastian Valencia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
+   "id": "mimesis-la-culpa-no-la-tiene-el-burro",
+   "titulo": "Mimesis “La culpa no la tiene el burro”",
+   "artista": "Sebastián Valencia López",
+   "tecnica": "Grabado punta seca",
+   "soporte": "Durex",
+   "medidas": "",
+   "precio": 25000,
+   "descripcion": "Mimesis del artista Mexicano Jose Luiz Malo titulado “La culpa no la tiene el burro”",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/obra-07-1-g.webp",
-     "p": "img/obra-07-1-p.webp",
+     "g": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-g.webp",
+     "p": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-p.webp",
      "w": 2558,
      "h": 3837
     },
     {
-     "g": "img/obra-07-1-d1-g.webp",
-     "p": "img/obra-07-1-d1-p.webp",
+     "g": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-d1-g.webp",
+     "p": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-d1-p.webp",
      "w": 754,
      "h": 754,
      "detalle": true
     },
     {
-     "g": "img/obra-07-1-d2-g.webp",
-     "p": "img/obra-07-1-d2-p.webp",
+     "g": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-d2-g.webp",
+     "p": "img/mimesis-la-culpa-no-la-tiene-el-burro-1-d2-p.webp",
      "w": 754,
      "h": 754,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "obra-08",
-   "titulo": "Obra 08",
-   "artista": "Sebastian Valencia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
+   "id": "collage",
+   "titulo": "“Collage”",
+   "artista": "Sebastián Valencia López",
+   "tecnica": "Grabado punta seca",
+   "soporte": "Durex",
+   "medidas": "",
+   "precio": 25000,
+   "descripcion": "Grabado en punta seca, estampa 4/7",
+   "anio": "2025",
    "fotos": [
     {
-     "g": "img/obra-08-1-g.webp",
-     "p": "img/obra-08-1-p.webp",
+     "g": "img/collage-1-g.webp",
+     "p": "img/collage-1-p.webp",
      "w": 2173,
      "h": 3259
     },
     {
-     "g": "img/obra-08-1-d1-g.webp",
-     "p": "img/obra-08-1-d1-p.webp",
+     "g": "img/collage-1-d1-g.webp",
+     "p": "img/collage-1-d1-p.webp",
      "w": 641,
      "h": 640,
      "detalle": true
     },
     {
-     "g": "img/obra-08-1-d2-g.webp",
-     "p": "img/obra-08-1-d2-p.webp",
+     "g": "img/collage-1-d2-g.webp",
+     "p": "img/collage-1-d2-p.webp",
      "w": 641,
      "h": 641,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "obra-09",
-   "titulo": "Obra 09",
-   "artista": "Sebastian Valencia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
+   "id": "mimesis-san-cristobal",
+   "titulo": "Mimesis “San Cristobal”",
+   "artista": "Sebastián Valencia López",
+   "tecnica": "Grabado punta seca",
+   "soporte": "Durex",
+   "medidas": "",
+   "precio": 25000,
+   "descripcion": "Mimesis del artista Alberto Durero titulado “San Cristobal”",
+   "anio": "2025",
    "fotos": [
     {
-     "g": "img/obra-09-1-g.webp",
-     "p": "img/obra-09-1-p.webp",
+     "g": "img/mimesis-san-cristobal-1-g.webp",
+     "p": "img/mimesis-san-cristobal-1-p.webp",
      "w": 2548,
      "h": 3822
     },
     {
-     "g": "img/obra-09-1-d1-g.webp",
-     "p": "img/obra-09-1-d1-p.webp",
+     "g": "img/mimesis-san-cristobal-1-d1-g.webp",
+     "p": "img/mimesis-san-cristobal-1-d1-p.webp",
      "w": 751,
      "h": 751,
      "detalle": true
     },
     {
-     "g": "img/obra-09-1-d2-g.webp",
-     "p": "img/obra-09-1-d2-p.webp",
+     "g": "img/mimesis-san-cristobal-1-d2-g.webp",
+     "p": "img/mimesis-san-cristobal-1-d2-p.webp",
      "w": 751,
      "h": 751,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "obra-10",
-   "titulo": "Obra 10",
-   "artista": "Sebastian Valencia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
+   "id": "mimesis-la-huida",
+   "titulo": "Mimesis “La huida”",
+   "artista": "Sebastián Valencia López",
+   "tecnica": "Grabado linoelo",
+   "soporte": "Durex",
+   "medidas": "",
+   "precio": 25000,
+   "descripcion": "Mimesis “La Huida”",
+   "anio": "2024",
    "fotos": [
     {
-     "g": "img/obra-10-1-g.webp",
-     "p": "img/obra-10-1-p.webp",
+     "g": "img/mimesis-la-huida-1-g.webp",
+     "p": "img/mimesis-la-huida-1-p.webp",
      "w": 2275,
      "h": 2655
     },
     {
-     "g": "img/obra-10-1-d1-g.webp",
-     "p": "img/obra-10-1-d1-p.webp",
+     "g": "img/mimesis-la-huida-1-d1-g.webp",
+     "p": "img/mimesis-la-huida-1-d1-p.webp",
      "w": 674,
      "h": 673,
      "detalle": true
     },
     {
-     "g": "img/obra-10-1-d2-g.webp",
-     "p": "img/obra-10-1-d2-p.webp",
+     "g": "img/mimesis-la-huida-1-d2-g.webp",
+     "p": "img/mimesis-la-huida-1-d2-p.webp",
      "w": 673,
      "h": 674,
      "detalle": true
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
    "id": "obra-11",
@@ -270,11 +272,11 @@ window.SUBASTA = {
   {
    "id": "el-cuerpo-habitando-la-perdida",
    "titulo": "El cuerpo habitando la pérdida",
-   "artista": "Andrea Betancur",
+   "artista": "Andrea Betancur (hopeofdisamore)",
    "tecnica": "Acrílico",
    "soporte": "Lienzo",
    "medidas": "50 × 70 cm",
-   "precio": 150000,
+   "precio": 170000,
    "descripcion": "",
    "anio": "2025",
    "fotos": [
@@ -307,7 +309,7 @@ window.SUBASTA = {
    "artista": "Jhon Sebastian Tabares Ceballos",
    "tecnica": "Escultura tradicional",
    "soporte": "Yeso tipo 3, arcilla polimérica, porcelana fría",
-   "medidas": "Por confirmar",
+   "medidas": "",
    "precio": 350000,
    "descripcion": "",
    "anio": "2025",
@@ -330,6 +332,438 @@ window.SUBASTA = {
      "p": "img/reina-matrix-umbrea-1-d2-p.webp",
      "w": 1047,
      "h": 1048,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "xenomorfosis-xha-drial",
+   "titulo": "Xenomorfosis xha,drial",
+   "artista": "Daniel Peña",
+   "tecnica": "Reproducción en yeso, modelado en arcilla polimérica, masilla epóxica, tela y pintura al óleo",
+   "soporte": "",
+   "medidas": "67 × 39 × 14 cm",
+   "precio": 1250000,
+   "descripcion": "",
+   "anio": "2025",
+   "fotos": [
+    {
+     "g": "img/xenomorfosis-xha-drial-1-g.webp",
+     "p": "img/xenomorfosis-xha-drial-1-p.webp",
+     "w": 3479,
+     "h": 5625
+    },
+    {
+     "g": "img/xenomorfosis-xha-drial-1-d1-g.webp",
+     "p": "img/xenomorfosis-xha-drial-1-d1-p.webp",
+     "w": 1037,
+     "h": 1037,
+     "detalle": true
+    },
+    {
+     "g": "img/xenomorfosis-xha-drial-1-d2-g.webp",
+     "p": "img/xenomorfosis-xha-drial-1-d2-p.webp",
+     "w": 1037,
+     "h": 1037,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "neutrofilo-quiron",
+   "titulo": "Neutrófilo Quirón",
+   "artista": "Jhon Sebastian Tabares Ceballos",
+   "tecnica": "Escultura",
+   "soporte": "Yeso tipo 3 arcilla polimérica porcelana fría",
+   "medidas": "",
+   "precio": 600000,
+   "descripcion": "",
+   "anio": "2024",
+   "fotos": [
+    {
+     "g": "img/neutrofilo-quiron-1-g.webp",
+     "p": "img/neutrofilo-quiron-1-p.webp",
+     "w": 4000,
+     "h": 6000
+    },
+    {
+     "g": "img/neutrofilo-quiron-1-d1-g.webp",
+     "p": "img/neutrofilo-quiron-1-d1-p.webp",
+     "w": 1180,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/neutrofilo-quiron-1-d2-g.webp",
+     "p": "img/neutrofilo-quiron-1-d2-p.webp",
+     "w": 1179,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/neutrofilo-quiron-2-g.webp",
+     "p": "img/neutrofilo-quiron-2-p.webp",
+     "w": 4000,
+     "h": 6000
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "ciempies-vetustu-anciano",
+   "titulo": "Ciempiés Vetustu Anciano",
+   "artista": "Jhon Sebastian Tabares Ceballos",
+   "tecnica": "Escultura",
+   "soporte": "Yeso tipo 3 arcilla polimérica porcelana fría",
+   "medidas": "",
+   "precio": 600000,
+   "descripcion": "",
+   "anio": "2025",
+   "fotos": [
+    {
+     "g": "img/ciempies-vetustu-anciano-1-g.webp",
+     "p": "img/ciempies-vetustu-anciano-1-p.webp",
+     "w": 4000,
+     "h": 6000
+    },
+    {
+     "g": "img/ciempies-vetustu-anciano-1-d1-g.webp",
+     "p": "img/ciempies-vetustu-anciano-1-d1-p.webp",
+     "w": 1180,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/ciempies-vetustu-anciano-1-d2-g.webp",
+     "p": "img/ciempies-vetustu-anciano-1-d2-p.webp",
+     "w": 1179,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/ciempies-vetustu-anciano-2-g.webp",
+     "p": "img/ciempies-vetustu-anciano-2-p.webp",
+     "w": 4000,
+     "h": 6000
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "simbiosis",
+   "titulo": "Simbiosis",
+   "artista": "Daniel Peña",
+   "tecnica": "Reproducción en resina",
+   "soporte": "",
+   "medidas": "50 × 15 × 19 cm",
+   "precio": 370000,
+   "descripcion": "",
+   "anio": "2020",
+   "fotos": [
+    {
+     "g": "img/simbiosis-1-g.webp",
+     "p": "img/simbiosis-1-p.webp",
+     "w": 4000,
+     "h": 6000
+    },
+    {
+     "g": "img/simbiosis-1-d1-g.webp",
+     "p": "img/simbiosis-1-d1-p.webp",
+     "w": 1179,
+     "h": 1180,
+     "detalle": true
+    },
+    {
+     "g": "img/simbiosis-1-d2-g.webp",
+     "p": "img/simbiosis-1-d2-p.webp",
+     "w": 1179,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/simbiosis-2-g.webp",
+     "p": "img/simbiosis-2-p.webp",
+     "w": 4000,
+     "h": 6000
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "chytreon",
+   "titulo": "Chytreon",
+   "artista": "Daniel Peña",
+   "tecnica": "Modelado tecnica mixta",
+   "soporte": "Madera",
+   "medidas": "94x4080cm",
+   "precio": 470000,
+   "descripcion": "",
+   "anio": "2025",
+   "fotos": [
+    {
+     "g": "img/chytreon-1-g.webp",
+     "p": "img/chytreon-1-p.webp",
+     "w": 4000,
+     "h": 6000
+    },
+    {
+     "g": "img/chytreon-1-d1-g.webp",
+     "p": "img/chytreon-1-d1-p.webp",
+     "w": 1179,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/chytreon-1-d2-g.webp",
+     "p": "img/chytreon-1-d2-p.webp",
+     "w": 1179,
+     "h": 1179,
+     "detalle": true
+    },
+    {
+     "g": "img/chytreon-2-g.webp",
+     "p": "img/chytreon-2-p.webp",
+     "w": 4000,
+     "h": 6000
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "angel-de-la-guarda",
+   "titulo": "Angel de la guarda",
+   "artista": "Daniel Peña",
+   "tecnica": "Ilustración a grafito",
+   "soporte": "Papel opalina",
+   "medidas": "15,5x 22cm",
+   "precio": 60000,
+   "descripcion": "",
+   "anio": "2020",
+   "fotos": [
+    {
+     "g": "img/angel-de-la-guarda-1-g.webp",
+     "p": "img/angel-de-la-guarda-1-p.webp",
+     "w": 3904,
+     "h": 2845
+    },
+    {
+     "g": "img/angel-de-la-guarda-1-d1-g.webp",
+     "p": "img/angel-de-la-guarda-1-d1-p.webp",
+     "w": 841,
+     "h": 841,
+     "detalle": true
+    },
+    {
+     "g": "img/angel-de-la-guarda-1-d2-g.webp",
+     "p": "img/angel-de-la-guarda-1-d2-p.webp",
+     "w": 841,
+     "h": 841,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "la-virgen",
+   "titulo": "La virgen",
+   "artista": "Daniel Peña",
+   "tecnica": "Ilustración a grafito",
+   "soporte": "Papel opalina",
+   "medidas": "15,5x 22cm",
+   "precio": 80000,
+   "descripcion": "",
+   "anio": "2020",
+   "fotos": [
+    {
+     "g": "img/la-virgen-1-g.webp",
+     "p": "img/la-virgen-1-p.webp",
+     "w": 3181,
+     "h": 4422
+    },
+    {
+     "g": "img/la-virgen-1-d1-g.webp",
+     "p": "img/la-virgen-1-d1-p.webp",
+     "w": 953,
+     "h": 953,
+     "detalle": true
+    },
+    {
+     "g": "img/la-virgen-1-d2-g.webp",
+     "p": "img/la-virgen-1-d2-p.webp",
+     "w": 953,
+     "h": 953,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "primigenia-del-caos",
+   "titulo": "Primigenia del caos",
+   "artista": "Daniel Peña",
+   "tecnica": "Carboncillo",
+   "soporte": "Opalina",
+   "medidas": "35 × 21 cm",
+   "precio": 160000,
+   "descripcion": "",
+   "anio": "2023",
+   "fotos": [
+    {
+     "g": "img/primigenia-del-caos-1-g.webp",
+     "p": "img/primigenia-del-caos-1-p.webp",
+     "w": 3217,
+     "h": 4765
+    },
+    {
+     "g": "img/primigenia-del-caos-1-d1-g.webp",
+     "p": "img/primigenia-del-caos-1-d1-p.webp",
+     "w": 951,
+     "h": 950,
+     "detalle": true
+    },
+    {
+     "g": "img/primigenia-del-caos-1-d2-g.webp",
+     "p": "img/primigenia-del-caos-1-d2-p.webp",
+     "w": 950,
+     "h": 951,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "batman",
+   "titulo": "Batman",
+   "artista": "Juan Sebastián Duque Vanegas",
+   "tecnica": "Óleo",
+   "soporte": "Lienzo",
+   "medidas": "60 × 45 cm",
+   "precio": 150000,
+   "descripcion": "De la serie «De los cómics a la pintura», inspirada en Alex Ross.",
+   "anio": "2025",
+   "fotos": [
+    {
+     "g": "img/batman-1-g.webp",
+     "p": "img/batman-1-p.webp",
+     "w": 3686,
+     "h": 5470
+    },
+    {
+     "g": "img/batman-1-d1-g.webp",
+     "p": "img/batman-1-d1-p.webp",
+     "w": 1095,
+     "h": 1096,
+     "detalle": true
+    },
+    {
+     "g": "img/batman-1-d2-g.webp",
+     "p": "img/batman-1-d2-p.webp",
+     "w": 1095,
+     "h": 1095,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "superman",
+   "titulo": "Superman",
+   "artista": "Juan Sebastián Duque Vanegas",
+   "tecnica": "Óleo",
+   "soporte": "Lienzo",
+   "medidas": "60 × 45 cm",
+   "precio": 150000,
+   "descripcion": "De la serie «De los cómics a la pintura», inspirada en Alex Ross.",
+   "anio": "2025",
+   "fotos": [
+    {
+     "g": "img/superman-1-g.webp",
+     "p": "img/superman-1-p.webp",
+     "w": 3341,
+     "h": 4920
+    },
+    {
+     "g": "img/superman-1-d1-g.webp",
+     "p": "img/superman-1-d1-p.webp",
+     "w": 1000,
+     "h": 1000,
+     "detalle": true
+    },
+    {
+     "g": "img/superman-1-d2-g.webp",
+     "p": "img/superman-1-d2-p.webp",
+     "w": 1001,
+     "h": 1001,
+     "detalle": true
+    }
+   ],
+   "pendiente": false
+  },
+  {
+   "id": "putrefaccion",
+   "titulo": "Putrefaccion",
+   "artista": "Sofia",
+   "tecnica": "",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/putrefaccion-1-g.webp",
+     "p": "img/putrefaccion-1-p.webp",
+     "w": 1204,
+     "h": 1600
+    },
+    {
+     "g": "img/putrefaccion-1-d1-g.webp",
+     "p": "img/putrefaccion-1-d1-p.webp",
+     "w": 356,
+     "h": 357,
+     "detalle": true
+    },
+    {
+     "g": "img/putrefaccion-1-d2-g.webp",
+     "p": "img/putrefaccion-1-d2-p.webp",
+     "w": 356,
+     "h": 356,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "tributo-bosquejo-blacksad",
+   "titulo": "Tributo Bosquejo Blacksad",
+   "artista": "Sofia",
+   "tecnica": "Lapiz de color",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/tributo-bosquejo-blacksad-1-g.webp",
+     "p": "img/tributo-bosquejo-blacksad-1-p.webp",
+     "w": 1003,
+     "h": 1529
+    },
+    {
+     "g": "img/tributo-bosquejo-blacksad-1-d1-g.webp",
+     "p": "img/tributo-bosquejo-blacksad-1-d1-p.webp",
+     "w": 299,
+     "h": 300,
+     "detalle": true
+    },
+    {
+     "g": "img/tributo-bosquejo-blacksad-1-d2-g.webp",
+     "p": "img/tributo-bosquejo-blacksad-1-d2-p.webp",
+     "w": 299,
+     "h": 299,
      "detalle": true
     }
    ],
@@ -472,432 +906,272 @@ window.SUBASTA = {
    "pendiente": false
   },
   {
-   "id": "xenomorfosis-xha-drial",
-   "titulo": "Xenomorfosis xha,drial",
-   "artista": "Daniel Peña",
-   "tecnica": "Reproducción en yeso, modelado en arcilla polimérica, masilla epóxica, tela y pintura al óleo",
+   "id": "girasoles",
+   "titulo": "Girasoles",
+   "artista": "",
+   "tecnica": "Óleo",
    "soporte": "",
-   "medidas": "67 × 39 × 14 cm",
-   "precio": 1250000,
-   "descripcion": "",
-   "anio": "2025",
-   "fotos": [
-    {
-     "g": "img/xenomorfosis-xha-drial-1-g.webp",
-     "p": "img/xenomorfosis-xha-drial-1-p.webp",
-     "w": 3479,
-     "h": 5625
-    },
-    {
-     "g": "img/xenomorfosis-xha-drial-1-d1-g.webp",
-     "p": "img/xenomorfosis-xha-drial-1-d1-p.webp",
-     "w": 1037,
-     "h": 1037,
-     "detalle": true
-    },
-    {
-     "g": "img/xenomorfosis-xha-drial-1-d2-g.webp",
-     "p": "img/xenomorfosis-xha-drial-1-d2-p.webp",
-     "w": 1037,
-     "h": 1037,
-     "detalle": true
-    }
-   ],
-   "pendiente": false
-  },
-  {
-   "id": "neutrofilo-quiron",
-   "titulo": "Neutrófilo Quirón",
-   "artista": "Jhon Sebastian Tabares Ceballos",
-   "tecnica": "Escultura",
-   "soporte": "Yeso tipo 3 arcilla polimérica porcelana fría",
-   "medidas": "Por confirmar",
-   "precio": 600000,
-   "descripcion": "",
-   "anio": "2024",
-   "fotos": [
-    {
-     "g": "img/neutrofilo-quiron-1-g.webp",
-     "p": "img/neutrofilo-quiron-1-p.webp",
-     "w": 4000,
-     "h": 6000
-    },
-    {
-     "g": "img/neutrofilo-quiron-1-d1-g.webp",
-     "p": "img/neutrofilo-quiron-1-d1-p.webp",
-     "w": 1180,
-     "h": 1179,
-     "detalle": true
-    },
-    {
-     "g": "img/neutrofilo-quiron-1-d2-g.webp",
-     "p": "img/neutrofilo-quiron-1-d2-p.webp",
-     "w": 1179,
-     "h": 1179,
-     "detalle": true
-    },
-    {
-     "g": "img/neutrofilo-quiron-2-g.webp",
-     "p": "img/neutrofilo-quiron-2-p.webp",
-     "w": 4000,
-     "h": 6000
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "ciempies-vetustu-anciano",
-   "titulo": "Ciempiés Vetustu Anciano",
-   "artista": "Jhon Sebastian Tabares Ceballos",
-   "tecnica": "Escultura",
-   "soporte": "Yeso tipo 3 arcilla polimérica porcelana fría",
-   "medidas": "Por confirmar",
-   "precio": 600000,
-   "descripcion": "",
-   "anio": "2025",
-   "fotos": [
-    {
-     "g": "img/ciempies-vetustu-anciano-1-g.webp",
-     "p": "img/ciempies-vetustu-anciano-1-p.webp",
-     "w": 4000,
-     "h": 6000
-    },
-    {
-     "g": "img/ciempies-vetustu-anciano-1-d1-g.webp",
-     "p": "img/ciempies-vetustu-anciano-1-d1-p.webp",
-     "w": 1180,
-     "h": 1179,
-     "detalle": true
-    },
-    {
-     "g": "img/ciempies-vetustu-anciano-1-d2-g.webp",
-     "p": "img/ciempies-vetustu-anciano-1-d2-p.webp",
-     "w": 1179,
-     "h": 1179,
-     "detalle": true
-    },
-    {
-     "g": "img/ciempies-vetustu-anciano-2-g.webp",
-     "p": "img/ciempies-vetustu-anciano-2-p.webp",
-     "w": 4000,
-     "h": 6000
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "simbiosis",
-   "titulo": "Simbiosis",
-   "artista": "Daniel Peña",
-   "tecnica": "Por confirmar",
-   "soporte": "",
-   "medidas": "50 × 15 × 19 cm",
-   "precio": 370000,
-   "descripcion": "",
-   "anio": "2020",
-   "fotos": [
-    {
-     "g": "img/simbiosis-1-g.webp",
-     "p": "img/simbiosis-1-p.webp",
-     "w": 4000,
-     "h": 6000
-    },
-    {
-     "g": "img/simbiosis-1-d1-g.webp",
-     "p": "img/simbiosis-1-d1-p.webp",
-     "w": 1179,
-     "h": 1180,
-     "detalle": true
-    },
-    {
-     "g": "img/simbiosis-1-d2-g.webp",
-     "p": "img/simbiosis-1-d2-p.webp",
-     "w": 1179,
-     "h": 1179,
-     "detalle": true
-    },
-    {
-     "g": "img/simbiosis-2-g.webp",
-     "p": "img/simbiosis-2-p.webp",
-     "w": 4000,
-     "h": 6000
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "chytreon",
-   "titulo": "Chytreon",
-   "artista": "Daniel Peña",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
+   "medidas": "",
    "precio": null,
    "descripcion": "",
    "anio": "",
    "fotos": [
     {
-     "g": "img/chytreon-1-g.webp",
-     "p": "img/chytreon-1-p.webp",
-     "w": 4000,
-     "h": 6000
+     "g": "img/girasoles-1-g.webp",
+     "p": "img/girasoles-1-p.webp",
+     "w": 3642,
+     "h": 3717
     },
     {
-     "g": "img/chytreon-1-d1-g.webp",
-     "p": "img/chytreon-1-d1-p.webp",
-     "w": 1179,
-     "h": 1179,
+     "g": "img/girasoles-1-d1-g.webp",
+     "p": "img/girasoles-1-d1-p.webp",
+     "w": 1086,
+     "h": 1085,
      "detalle": true
     },
     {
-     "g": "img/chytreon-1-d2-g.webp",
-     "p": "img/chytreon-1-d2-p.webp",
-     "w": 1179,
-     "h": 1179,
+     "g": "img/girasoles-1-d2-g.webp",
+     "p": "img/girasoles-1-d2-p.webp",
+     "w": 1085,
+     "h": 1086,
      "detalle": true
-    },
-    {
-     "g": "img/chytreon-2-g.webp",
-     "p": "img/chytreon-2-p.webp",
-     "w": 4000,
-     "h": 6000
     }
    ],
    "pendiente": true
   },
   {
-   "id": "angel-de-la-guarda",
-   "titulo": "Angel de la guarda",
-   "artista": "Daniel Peña",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
+   "id": "la-mujer-de-blanco",
+   "titulo": "La mujer de blanco",
+   "artista": "",
+   "tecnica": "Texturas en alto relieve",
+   "soporte": "",
+   "medidas": "",
    "precio": null,
    "descripcion": "",
    "anio": "",
    "fotos": [
     {
-     "g": "img/angel-de-la-guarda-1-g.webp",
-     "p": "img/angel-de-la-guarda-1-p.webp",
-     "w": 3904,
-     "h": 2845
+     "g": "img/la-mujer-de-blanco-1-g.webp",
+     "p": "img/la-mujer-de-blanco-1-p.webp",
+     "w": 3459,
+     "h": 4626
     },
     {
-     "g": "img/angel-de-la-guarda-1-d1-g.webp",
-     "p": "img/angel-de-la-guarda-1-d1-p.webp",
-     "w": 841,
-     "h": 841,
+     "g": "img/la-mujer-de-blanco-1-d1-g.webp",
+     "p": "img/la-mujer-de-blanco-1-d1-p.webp",
+     "w": 1034,
+     "h": 1034,
      "detalle": true
     },
     {
-     "g": "img/angel-de-la-guarda-1-d2-g.webp",
-     "p": "img/angel-de-la-guarda-1-d2-p.webp",
-     "w": 841,
-     "h": 841,
+     "g": "img/la-mujer-de-blanco-1-d2-g.webp",
+     "p": "img/la-mujer-de-blanco-1-d2-p.webp",
+     "w": 1034,
+     "h": 1034,
      "detalle": true
     }
    ],
    "pendiente": true
   },
   {
-   "id": "la-virgen",
+   "id": "gato-en-el-atardecer",
+   "titulo": "Gato en el atardecer",
+   "artista": "",
+   "tecnica": "Pintura digital",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/gato-en-el-atardecer-1-g.webp",
+     "p": "img/gato-en-el-atardecer-1-p.webp",
+     "w": 2655,
+     "h": 3691
+    },
+    {
+     "g": "img/gato-en-el-atardecer-1-d1-g.webp",
+     "p": "img/gato-en-el-atardecer-1-d1-p.webp",
+     "w": 795,
+     "h": 795,
+     "detalle": true
+    },
+    {
+     "g": "img/gato-en-el-atardecer-1-d2-g.webp",
+     "p": "img/gato-en-el-atardecer-1-d2-p.webp",
+     "w": 795,
+     "h": 795,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "cuerpo-desnudo",
+   "titulo": "Cuerpo desnudo",
+   "artista": "",
+   "tecnica": "Grisalla en acrílico",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/cuerpo-desnudo-1-g.webp",
+     "p": "img/cuerpo-desnudo-1-p.webp",
+     "w": 3854,
+     "h": 4305
+    },
+    {
+     "g": "img/cuerpo-desnudo-1-d1-g.webp",
+     "p": "img/cuerpo-desnudo-1-d1-p.webp",
+     "w": 1141,
+     "h": 1142,
+     "detalle": true
+    },
+    {
+     "g": "img/cuerpo-desnudo-1-d2-g.webp",
+     "p": "img/cuerpo-desnudo-1-d2-p.webp",
+     "w": 1142,
+     "h": 1141,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "el-traje-de-torero",
+   "titulo": "El traje de torero",
+   "artista": "",
+   "tecnica": "Texturas en alto relieve",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/el-traje-de-torero-1-g.webp",
+     "p": "img/el-traje-de-torero-1-p.webp",
+     "w": 2859,
+     "h": 3866
+    },
+    {
+     "g": "img/el-traje-de-torero-1-d1-g.webp",
+     "p": "img/el-traje-de-torero-1-d1-p.webp",
+     "w": 848,
+     "h": 849,
+     "detalle": true
+    },
+    {
+     "g": "img/el-traje-de-torero-1-d2-g.webp",
+     "p": "img/el-traje-de-torero-1-d2-p.webp",
+     "w": 848,
+     "h": 849,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "puerta",
+   "titulo": "Puerta",
+   "artista": "",
+   "tecnica": "Óleo",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/puerta-1-g.webp",
+     "p": "img/puerta-1-p.webp",
+     "w": 2757,
+     "h": 3778
+    },
+    {
+     "g": "img/puerta-1-d1-g.webp",
+     "p": "img/puerta-1-d1-p.webp",
+     "w": 827,
+     "h": 827,
+     "detalle": true
+    },
+    {
+     "g": "img/puerta-1-d2-g.webp",
+     "p": "img/puerta-1-d2-p.webp",
+     "w": 827,
+     "h": 827,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "gato-perturbador",
+   "titulo": "Gato perturbador",
+   "artista": "",
+   "tecnica": "Óleo",
+   "soporte": "",
+   "medidas": "",
+   "precio": null,
+   "descripcion": "",
+   "anio": "",
+   "fotos": [
+    {
+     "g": "img/gato-perturbador-1-g.webp",
+     "p": "img/gato-perturbador-1-p.webp",
+     "w": 4344,
+     "h": 3454
+    },
+    {
+     "g": "img/gato-perturbador-1-d1-g.webp",
+     "p": "img/gato-perturbador-1-d1-p.webp",
+     "w": 1035,
+     "h": 1036,
+     "detalle": true
+    },
+    {
+     "g": "img/gato-perturbador-1-d2-g.webp",
+     "p": "img/gato-perturbador-1-d2-p.webp",
+     "w": 1036,
+     "h": 1035,
+     "detalle": true
+    }
+   ],
+   "pendiente": true
+  },
+  {
+   "id": "la-virgen-b",
    "titulo": "La virgen",
-   "artista": "Daniel Peña",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
+   "artista": "",
+   "tecnica": "Texturas en alto relieve",
+   "soporte": "",
+   "medidas": "",
    "precio": null,
    "descripcion": "",
    "anio": "",
    "fotos": [
     {
-     "g": "img/la-virgen-1-g.webp",
-     "p": "img/la-virgen-1-p.webp",
-     "w": 3181,
-     "h": 4422
+     "g": "img/la-virgen-b-1-g.webp",
+     "p": "img/la-virgen-b-1-p.webp",
+     "w": 3313,
+     "h": 4436
     },
     {
-     "g": "img/la-virgen-1-d1-g.webp",
-     "p": "img/la-virgen-1-d1-p.webp",
-     "w": 953,
-     "h": 953,
+     "g": "img/la-virgen-b-1-d1-g.webp",
+     "p": "img/la-virgen-b-1-d1-p.webp",
+     "w": 991,
+     "h": 991,
      "detalle": true
     },
     {
-     "g": "img/la-virgen-1-d2-g.webp",
-     "p": "img/la-virgen-1-d2-p.webp",
-     "w": 953,
-     "h": 953,
-     "detalle": true
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "primigenia-del-caos",
-   "titulo": "Primigenia del caos",
-   "artista": "Daniel Peña",
-   "tecnica": "Carboncillo",
-   "soporte": "Opalina",
-   "medidas": "35 × 21 cm",
-   "precio": null,
-   "descripcion": "",
-   "anio": "2023",
-   "fotos": [
-    {
-     "g": "img/primigenia-del-caos-1-g.webp",
-     "p": "img/primigenia-del-caos-1-p.webp",
-     "w": 3217,
-     "h": 4765
-    },
-    {
-     "g": "img/primigenia-del-caos-1-d1-g.webp",
-     "p": "img/primigenia-del-caos-1-d1-p.webp",
-     "w": 951,
-     "h": 950,
-     "detalle": true
-    },
-    {
-     "g": "img/primigenia-del-caos-1-d2-g.webp",
-     "p": "img/primigenia-del-caos-1-d2-p.webp",
-     "w": 950,
-     "h": 951,
-     "detalle": true
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "batman",
-   "titulo": "Batman",
-   "artista": "Juan Sebastián Duque Vanegas",
-   "tecnica": "Óleo",
-   "soporte": "Lienzo",
-   "medidas": "60 × 45 cm",
-   "precio": 150000,
-   "descripcion": "De la serie «De los cómics a la pintura», inspirada en Alex Ross.",
-   "anio": "2025",
-   "fotos": [
-    {
-     "g": "img/batman-1-g.webp",
-     "p": "img/batman-1-p.webp",
-     "w": 3686,
-     "h": 5470
-    },
-    {
-     "g": "img/batman-1-d1-g.webp",
-     "p": "img/batman-1-d1-p.webp",
-     "w": 1095,
-     "h": 1096,
-     "detalle": true
-    },
-    {
-     "g": "img/batman-1-d2-g.webp",
-     "p": "img/batman-1-d2-p.webp",
-     "w": 1095,
-     "h": 1095,
-     "detalle": true
-    }
-   ],
-   "pendiente": false
-  },
-  {
-   "id": "superman",
-   "titulo": "Superman",
-   "artista": "Juan Sebastián Duque Vanegas",
-   "tecnica": "Óleo",
-   "soporte": "Lienzo",
-   "medidas": "60 × 45 cm",
-   "precio": 150000,
-   "descripcion": "De la serie «De los cómics a la pintura», inspirada en Alex Ross.",
-   "anio": "2025",
-   "fotos": [
-    {
-     "g": "img/superman-1-g.webp",
-     "p": "img/superman-1-p.webp",
-     "w": 3341,
-     "h": 4920
-    },
-    {
-     "g": "img/superman-1-d1-g.webp",
-     "p": "img/superman-1-d1-p.webp",
-     "w": 1000,
-     "h": 1000,
-     "detalle": true
-    },
-    {
-     "g": "img/superman-1-d2-g.webp",
-     "p": "img/superman-1-d2-p.webp",
-     "w": 1001,
-     "h": 1001,
-     "detalle": true
-    }
-   ],
-   "pendiente": false
-  },
-  {
-   "id": "putrefaccion",
-   "titulo": "Putrefaccion",
-   "artista": "Sofia",
-   "tecnica": "Por confirmar",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
-   "fotos": [
-    {
-     "g": "img/putrefaccion-1-g.webp",
-     "p": "img/putrefaccion-1-p.webp",
-     "w": 1204,
-     "h": 1600
-    },
-    {
-     "g": "img/putrefaccion-1-d1-g.webp",
-     "p": "img/putrefaccion-1-d1-p.webp",
-     "w": 356,
-     "h": 357,
-     "detalle": true
-    },
-    {
-     "g": "img/putrefaccion-1-d2-g.webp",
-     "p": "img/putrefaccion-1-d2-p.webp",
-     "w": 356,
-     "h": 356,
-     "detalle": true
-    }
-   ],
-   "pendiente": true
-  },
-  {
-   "id": "tributo-bosquejo-blacksad",
-   "titulo": "Tributo Bosquejo Blacksad",
-   "artista": "Sofia",
-   "tecnica": "Lápiz de color",
-   "soporte": "Por confirmar",
-   "medidas": "Por confirmar",
-   "precio": null,
-   "descripcion": "",
-   "anio": "",
-   "fotos": [
-    {
-     "g": "img/tributo-bosquejo-blacksad-1-g.webp",
-     "p": "img/tributo-bosquejo-blacksad-1-p.webp",
-     "w": 1003,
-     "h": 1529
-    },
-    {
-     "g": "img/tributo-bosquejo-blacksad-1-d1-g.webp",
-     "p": "img/tributo-bosquejo-blacksad-1-d1-p.webp",
-     "w": 299,
-     "h": 300,
-     "detalle": true
-    },
-    {
-     "g": "img/tributo-bosquejo-blacksad-1-d2-g.webp",
-     "p": "img/tributo-bosquejo-blacksad-1-d2-p.webp",
-     "w": 299,
-     "h": 299,
+     "g": "img/la-virgen-b-1-d2-g.webp",
+     "p": "img/la-virgen-b-1-d2-p.webp",
+     "w": 991,
+     "h": 991,
      "detalle": true
     }
    ],
