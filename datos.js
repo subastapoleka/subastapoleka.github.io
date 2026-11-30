@@ -19,7 +19,7 @@ window.SUBASTA = {
   "hora_musica": "6:30 p.m.",
   "musica": [
    {
-    "nombre": "Andreina.music",
+    "nombre": "Andreina",
     "hora": "6:30 p.m.",
     "enlace": "https://www.instagram.com/andreina.music/"
    },
