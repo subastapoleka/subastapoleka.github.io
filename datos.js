@@ -906,32 +906,32 @@ window.SUBASTA = {
    "pendiente": false
   },
   {
-   "id": "girasoles",
-   "titulo": "Girasoles",
-   "artista": "",
+   "id": "mimesis",
+   "titulo": "Mimesis",
+   "artista": "Greis",
    "tecnica": "Óleo",
-   "soporte": "",
+   "soporte": "Lienzo",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/girasoles-1-g.webp",
-     "p": "img/girasoles-1-p.webp",
+     "g": "img/mimesis-1-g.webp",
+     "p": "img/mimesis-1-p.webp",
      "w": 3642,
      "h": 3717
     },
     {
-     "g": "img/girasoles-1-d1-g.webp",
-     "p": "img/girasoles-1-d1-p.webp",
+     "g": "img/mimesis-1-d1-g.webp",
+     "p": "img/mimesis-1-d1-p.webp",
      "w": 1086,
      "h": 1085,
      "detalle": true
     },
     {
-     "g": "img/girasoles-1-d2-g.webp",
-     "p": "img/girasoles-1-d2-p.webp",
+     "g": "img/mimesis-1-d2-g.webp",
+     "p": "img/mimesis-1-d2-p.webp",
      "w": 1085,
      "h": 1086,
      "detalle": true
@@ -942,13 +942,13 @@ window.SUBASTA = {
   {
    "id": "la-mujer-de-blanco",
    "titulo": "La mujer de blanco",
-   "artista": "",
+   "artista": "Maria Alejandra",
    "tecnica": "Texturas en alto relieve",
-   "soporte": "",
+   "soporte": "Lienzo",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
      "g": "img/la-mujer-de-blanco-1-g.webp",
@@ -974,32 +974,32 @@ window.SUBASTA = {
    "pendiente": true
   },
   {
-   "id": "gato-en-el-atardecer",
-   "titulo": "Gato en el atardecer",
-   "artista": "",
+   "id": "atardecer",
+   "titulo": "Atardecer",
+   "artista": "Felipe Buitrago(Necio)",
    "tecnica": "Pintura digital",
    "soporte": "",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/gato-en-el-atardecer-1-g.webp",
-     "p": "img/gato-en-el-atardecer-1-p.webp",
+     "g": "img/atardecer-1-g.webp",
+     "p": "img/atardecer-1-p.webp",
      "w": 2655,
      "h": 3691
     },
     {
-     "g": "img/gato-en-el-atardecer-1-d1-g.webp",
-     "p": "img/gato-en-el-atardecer-1-d1-p.webp",
+     "g": "img/atardecer-1-d1-g.webp",
+     "p": "img/atardecer-1-d1-p.webp",
      "w": 795,
      "h": 795,
      "detalle": true
     },
     {
-     "g": "img/gato-en-el-atardecer-1-d2-g.webp",
-     "p": "img/gato-en-el-atardecer-1-d2-p.webp",
+     "g": "img/atardecer-1-d2-g.webp",
+     "p": "img/atardecer-1-d2-p.webp",
      "w": 795,
      "h": 795,
      "detalle": true
@@ -1008,66 +1008,78 @@ window.SUBASTA = {
    "pendiente": true
   },
   {
-   "id": "cuerpo-desnudo",
-   "titulo": "Cuerpo desnudo",
-   "artista": "",
-   "tecnica": "Grisalla en acrílico",
-   "soporte": "",
-   "medidas": "",
-   "precio": null,
+   "id": "catedral-de-manizales",
+   "titulo": "Catedral de Manizales",
+   "artista": "Estiven Erazo",
+   "tecnica": "Acrílico sobre lienzo",
+   "soporte": "Lienzo",
+   "medidas": "120 × 80",
+   "precio": 1000000,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/cuerpo-desnudo-1-g.webp",
-     "p": "img/cuerpo-desnudo-1-p.webp",
-     "w": 3854,
-     "h": 4305
+     "g": "img/catedral-de-manizales-1-g.webp",
+     "p": "img/catedral-de-manizales-1-p.webp",
+     "w": 992,
+     "h": 1492
     },
     {
-     "g": "img/cuerpo-desnudo-1-d1-g.webp",
-     "p": "img/cuerpo-desnudo-1-d1-p.webp",
-     "w": 1141,
-     "h": 1142,
+     "g": "img/catedral-de-manizales-1-d1-g.webp",
+     "p": "img/catedral-de-manizales-1-d1-p.webp",
+     "w": 293,
+     "h": 292,
      "detalle": true
     },
     {
-     "g": "img/cuerpo-desnudo-1-d2-g.webp",
-     "p": "img/cuerpo-desnudo-1-d2-p.webp",
-     "w": 1142,
-     "h": 1141,
+     "g": "img/catedral-de-manizales-1-d2-g.webp",
+     "p": "img/catedral-de-manizales-1-d2-p.webp",
+     "w": 293,
+     "h": 292,
      "detalle": true
+    },
+    {
+     "g": "img/catedral-de-manizales-2-g.webp",
+     "p": "img/catedral-de-manizales-2-p.webp",
+     "w": 576,
+     "h": 1024
+    },
+    {
+     "g": "img/catedral-de-manizales-3-g.webp",
+     "p": "img/catedral-de-manizales-3-p.webp",
+     "w": 576,
+     "h": 1024
     }
    ],
-   "pendiente": true
+   "pendiente": false
   },
   {
-   "id": "el-traje-de-torero",
-   "titulo": "El traje de torero",
-   "artista": "",
+   "id": "chaleco-torero",
+   "titulo": "Chaleco torero",
+   "artista": "Maria Alejandra",
    "tecnica": "Texturas en alto relieve",
-   "soporte": "",
+   "soporte": "Lienzo",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/el-traje-de-torero-1-g.webp",
-     "p": "img/el-traje-de-torero-1-p.webp",
+     "g": "img/chaleco-torero-1-g.webp",
+     "p": "img/chaleco-torero-1-p.webp",
      "w": 2859,
      "h": 3866
     },
     {
-     "g": "img/el-traje-de-torero-1-d1-g.webp",
-     "p": "img/el-traje-de-torero-1-d1-p.webp",
+     "g": "img/chaleco-torero-1-d1-g.webp",
+     "p": "img/chaleco-torero-1-d1-p.webp",
      "w": 848,
      "h": 849,
      "detalle": true
     },
     {
-     "g": "img/el-traje-de-torero-1-d2-g.webp",
-     "p": "img/el-traje-de-torero-1-d2-p.webp",
+     "g": "img/chaleco-torero-1-d2-g.webp",
+     "p": "img/chaleco-torero-1-d2-p.webp",
      "w": 848,
      "h": 849,
      "detalle": true
@@ -1078,13 +1090,13 @@ window.SUBASTA = {
   {
    "id": "puerta",
    "titulo": "Puerta",
-   "artista": "",
+   "artista": "Maria Alejandra",
    "tecnica": "Óleo",
    "soporte": "",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
      "g": "img/puerta-1-g.webp",
@@ -1110,32 +1122,32 @@ window.SUBASTA = {
    "pendiente": true
   },
   {
-   "id": "gato-perturbador",
-   "titulo": "Gato perturbador",
-   "artista": "",
+   "id": "mimesis-b",
+   "titulo": "Mimesis",
+   "artista": "Victor",
    "tecnica": "Óleo",
    "soporte": "",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/gato-perturbador-1-g.webp",
-     "p": "img/gato-perturbador-1-p.webp",
+     "g": "img/mimesis-b-1-g.webp",
+     "p": "img/mimesis-b-1-p.webp",
      "w": 4344,
      "h": 3454
     },
     {
-     "g": "img/gato-perturbador-1-d1-g.webp",
-     "p": "img/gato-perturbador-1-d1-p.webp",
+     "g": "img/mimesis-b-1-d1-g.webp",
+     "p": "img/mimesis-b-1-d1-p.webp",
      "w": 1035,
      "h": 1036,
      "detalle": true
     },
     {
-     "g": "img/gato-perturbador-1-d2-g.webp",
-     "p": "img/gato-perturbador-1-d2-p.webp",
+     "g": "img/mimesis-b-1-d2-g.webp",
+     "p": "img/mimesis-b-1-d2-p.webp",
      "w": 1036,
      "h": 1035,
      "detalle": true
@@ -1144,32 +1156,32 @@ window.SUBASTA = {
    "pendiente": true
   },
   {
-   "id": "la-virgen-b",
-   "titulo": "La virgen",
-   "artista": "",
+   "id": "virgen",
+   "titulo": "Virgen",
+   "artista": "Nora E. Patiño",
    "tecnica": "Texturas en alto relieve",
-   "soporte": "",
+   "soporte": "Lienzo",
    "medidas": "",
    "precio": null,
    "descripcion": "",
-   "anio": "",
+   "anio": "2026",
    "fotos": [
     {
-     "g": "img/la-virgen-b-1-g.webp",
-     "p": "img/la-virgen-b-1-p.webp",
+     "g": "img/virgen-1-g.webp",
+     "p": "img/virgen-1-p.webp",
      "w": 3313,
      "h": 4436
     },
     {
-     "g": "img/la-virgen-b-1-d1-g.webp",
-     "p": "img/la-virgen-b-1-d1-p.webp",
+     "g": "img/virgen-1-d1-g.webp",
+     "p": "img/virgen-1-d1-p.webp",
      "w": 991,
      "h": 991,
      "detalle": true
     },
     {
-     "g": "img/la-virgen-b-1-d2-g.webp",
-     "p": "img/la-virgen-b-1-d2-p.webp",
+     "g": "img/virgen-1-d2-g.webp",
+     "p": "img/virgen-1-d2-p.webp",
      "w": 991,
      "h": 991,
      "detalle": true
